@@ -5,6 +5,9 @@
   "CRYPTO": "Correction"
  },
  "buy": [],
- "sell": [],
- "tickets": "2026-11-30:6"
+ "sell": [
+  "ABBV",
+  "KO"
+ ],
+ "tickets": "2026-12-01:9"
 }
