@@ -5,10 +5,6 @@
   "CRYPTO": "Correction"
  },
  "buy": [],
- "sell": [
-  "ABBV",
-  "KO",
-  "TITAN.NS"
- ],
- "tickets": "2026-12-01:9"
+ "sell": [],
+ "tickets": "2026-12-02:8"
 }
