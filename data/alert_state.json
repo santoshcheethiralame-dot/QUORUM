@@ -2,7 +2,7 @@
  "regime": {
   "US": "Uptrend",
   "IN": "Uptrend",
-  "CRYPTO": "Correction"
+  "CRYPTO": "Crisis"
  },
  "buy": [
   "PANW",
@@ -13,8 +13,6 @@
   "MRK",
   "V"
  ],
- "sell": [
-  "TITAN.NS"
- ],
+ "sell": [],
  "tickets": "2026-12-03:9"
 }
