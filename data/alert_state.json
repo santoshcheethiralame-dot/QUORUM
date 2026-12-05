@@ -4,15 +4,7 @@
   "IN": "Uptrend",
   "CRYPTO": "Crisis"
  },
- "buy": [
-  "PANW",
-  "AMD",
-  "TXN",
-  "CVX",
-  "KO",
-  "MRK",
-  "V"
- ],
+ "buy": [],
  "sell": [],
- "tickets": "2026-12-03:9"
+ "tickets": "2026-12-04:1"
 }
