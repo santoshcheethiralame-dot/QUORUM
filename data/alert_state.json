@@ -4,7 +4,11 @@
   "IN": "Uptrend",
   "CRYPTO": "Crisis"
  },
- "buy": [],
- "sell": [],
- "tickets": "2026-12-04:1"
+ "buy": [
+  "JNJ"
+ ],
+ "sell": [
+  "AMD"
+ ],
+ "tickets": "2026-12-07:0"
 }
