@@ -20,8 +20,53 @@
   "BTC-USD": -0.0547,
   "ETH-USD": -1.6449
  },
- "last_bar": "2026-12-07",
- "pending": [],
+ "last_bar": "2026-12-08",
+ "pending": [
+  {
+   "symbol": "SMH",
+   "side": "Sell",
+   "qty": 0.5945,
+   "signed_qty": -0.5945,
+   "price": 422.91,
+   "notional": 251.42,
+   "from_w": -0.0067,
+   "to_w": -0.009,
+   "decided": "2026-12-08"
+  },
+  {
+   "symbol": "INDA",
+   "side": "Buy",
+   "qty": 36.64,
+   "signed_qty": 36.64,
+   "price": 53.23,
+   "notional": 1950.35,
+   "from_w": 0.0788,
+   "to_w": 0.0972,
+   "decided": "2026-12-08"
+  },
+  {
+   "symbol": "IEF",
+   "side": "Sell",
+   "qty": 29.3288,
+   "signed_qty": -29.3288,
+   "price": 90.87,
+   "notional": 2665.11,
+   "from_w": -0.0099,
+   "to_w": -0.035,
+   "decided": "2026-12-08"
+  },
+  {
+   "symbol": "HYG",
+   "side": "Sell",
+   "qty": 49.8736,
+   "signed_qty": -49.8736,
+   "price": 76.21,
+   "notional": 3800.87,
+   "from_w": -0.1649,
+   "to_w": -0.2007,
+   "decided": "2026-12-08"
+  }
+ ],
  "equity": [
   [
    "2026-11-13",
@@ -86,6 +131,10 @@
   [
    "2026-12-07",
    106083.69
+  ],
+  [
+   "2026-12-08",
+   106154.5
   ]
  ],
  "fills": [

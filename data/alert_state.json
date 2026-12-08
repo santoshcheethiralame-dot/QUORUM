@@ -1,14 +1,12 @@
 {
  "regime": {
-  "US": "Uptrend",
+  "US": "Correction",
   "IN": "Uptrend",
   "CRYPTO": "Crisis"
  },
  "buy": [
-  "JNJ"
+  "TITAN.NS"
  ],
- "sell": [
-  "AMD"
- ],
- "tickets": "2026-12-07:0"
+ "sell": [],
+ "tickets": "2026-12-08:4"
 }
