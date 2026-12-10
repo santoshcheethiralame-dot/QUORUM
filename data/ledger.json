@@ -1,70 +1,81 @@
 {
  "inception": "2026-11-13",
  "capital0": 100000.0,
- "cash": 90792.34883446798,
+ "cash": 95567.70461264577,
  "units": {
   "SPY": -0.1635,
   "EFA": -9.8254,
   "EEM": -24.9325,
-  "SMH": -1.6718,
-  "INDA": 157.1221,
+  "SMH": -2.2663,
+  "INDA": 193.7621,
   "TLT": -32.6426,
-  "IEF": -11.5766,
+  "IEF": -40.9054,
   "GLD": -19.3636,
   "DBC": 22.9593,
   "VNQ": 39.4471,
   "UUP": 1186.4407,
-  "HYG": -229.665,
+  "HYG": -279.5386,
   "QQQ": -1.3894,
   "IWM": -3.5631,
   "BTC-USD": -0.0547,
   "ETH-USD": -1.6449
  },
- "last_bar": "2026-12-08",
+ "last_bar": "2026-12-09",
  "pending": [
   {
-   "symbol": "SMH",
-   "side": "Sell",
-   "qty": 0.5945,
-   "signed_qty": -0.5945,
-   "price": 422.91,
-   "notional": 251.42,
-   "from_w": -0.0067,
-   "to_w": -0.009,
-   "decided": "2026-12-08"
-  },
-  {
    "symbol": "INDA",
-   "side": "Buy",
-   "qty": 36.64,
-   "signed_qty": 36.64,
-   "price": 53.23,
-   "notional": 1950.35,
-   "from_w": 0.0788,
-   "to_w": 0.0972,
-   "decided": "2026-12-08"
-  },
-  {
-   "symbol": "IEF",
    "side": "Sell",
-   "qty": 29.3288,
-   "signed_qty": -29.3288,
-   "price": 90.87,
-   "notional": 2665.11,
-   "from_w": -0.0099,
-   "to_w": -0.035,
-   "decided": "2026-12-08"
+   "qty": 22.63,
+   "signed_qty": -22.63,
+   "price": 53.09,
+   "notional": 1201.43,
+   "from_w": 0.1023,
+   "to_w": 0.0903,
+   "decided": "2026-12-09"
   },
   {
    "symbol": "HYG",
+   "side": "Buy",
+   "qty": 107.5437,
+   "signed_qty": 107.5437,
+   "price": 76.34,
+   "notional": 8209.89,
+   "from_w": -0.2122,
+   "to_w": -0.1305,
+   "decided": "2026-12-09"
+  },
+  {
+   "symbol": "GLD",
+   "side": "Buy",
+   "qty": 3.8303,
+   "signed_qty": 3.8303,
+   "price": 352.71,
+   "notional": 1350.99,
+   "from_w": -0.0679,
+   "to_w": -0.0545,
+   "decided": "2026-12-09"
+  },
+  {
+   "symbol": "BTC-USD",
+   "side": "Buy",
+   "qty": 0.0078,
+   "signed_qty": 0.0078,
+   "price": 50420.13,
+   "notional": 393.28,
+   "from_w": -0.0274,
+   "to_w": -0.0235,
+   "decided": "2026-12-09"
+  },
+  {
+   "symbol": "ETH-USD",
    "side": "Sell",
-   "qty": 49.8736,
-   "signed_qty": -49.8736,
-   "price": 76.21,
-   "notional": 3800.87,
-   "from_w": -0.1649,
-   "to_w": -0.2007,
-   "decided": "2026-12-08"
+   "qty": 0.5365,
+   "signed_qty": -0.5365,
+   "price": 1509.61,
+   "notional": 809.9,
+   "from_w": -0.0247,
+   "to_w": -0.0327,
+   "decided": "2026-12-09"
   }
  ],
  "equity": [
@@ -135,6 +146,10 @@
   [
    "2026-12-08",
    106154.5
+  ],
+  [
+   "2026-12-09",
+   100586.91
   ]
  ],
  "fills": [
@@ -729,6 +744,38 @@
    "qty": 11.7883,
    "price": 97.14,
    "notional": 1145.12
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "SMH",
+   "side": "Sell",
+   "qty": 0.5945,
+   "price": 422.18,
+   "notional": 250.99
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "INDA",
+   "side": "Buy",
+   "qty": 36.64,
+   "price": 53.17,
+   "notional": 1948.15
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "IEF",
+   "side": "Sell",
+   "qty": 29.3288,
+   "price": 91.19,
+   "notional": 2674.49
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "HYG",
+   "side": "Sell",
+   "qty": 49.8736,
+   "price": 76.24,
+   "notional": 3802.36
   }
  ]
 }
