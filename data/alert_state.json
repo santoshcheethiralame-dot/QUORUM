@@ -4,7 +4,11 @@
   "IN": "Bull run",
   "CRYPTO": "Crisis"
  },
- "buy": [],
- "sell": [],
- "tickets": "2026-12-09:5"
+ "buy": [
+  "ABBV"
+ ],
+ "sell": [
+  "UNP"
+ ],
+ "tickets": "2026-12-10:3"
 }
