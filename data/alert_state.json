@@ -5,10 +5,11 @@
   "CRYPTO": "Crisis"
  },
  "buy": [
-  "ABBV"
+  "ANET"
  ],
  "sell": [
-  "UNP"
+  "AAPL",
+  "CVX"
  ],
- "tickets": "2026-12-10:3"
+ "tickets": "2026-12-11:4"
 }
