@@ -2,14 +2,13 @@
  "regime": {
   "US": "Correction",
   "IN": "Bull run",
-  "CRYPTO": "Crisis"
+  "CRYPTO": "Bear market"
  },
  "buy": [
-  "ANET"
+  "PG"
  ],
  "sell": [
-  "AAPL",
-  "CVX"
+  "TXN"
  ],
- "tickets": "2026-12-11:4"
+ "tickets": "2026-12-14:3"
 }
