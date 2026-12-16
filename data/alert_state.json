@@ -4,11 +4,9 @@
   "IN": "Bull run",
   "CRYPTO": "Bear market"
  },
- "buy": [
-  "PG"
- ],
+ "buy": [],
  "sell": [
-  "TXN"
+  "LLY"
  ],
- "tickets": "2026-12-14:3"
+ "tickets": "2026-12-15:9"
 }
