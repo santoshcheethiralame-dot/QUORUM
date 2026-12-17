@@ -4,9 +4,10 @@
   "IN": "Bull run",
   "CRYPTO": "Bear market"
  },
- "buy": [],
- "sell": [
-  "LLY"
+ "buy": [
+  "MU",
+  "AMD"
  ],
- "tickets": "2026-12-15:9"
+ "sell": [],
+ "tickets": "2026-12-16:5"
 }
