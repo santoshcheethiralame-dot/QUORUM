@@ -5,9 +5,10 @@
   "CRYPTO": "Bear market"
  },
  "buy": [
-  "MU",
-  "AMD"
+  "TXN"
  ],
- "sell": [],
- "tickets": "2026-12-16:5"
+ "sell": [
+  "MU"
+ ],
+ "tickets": "2026-12-17:7"
 }
