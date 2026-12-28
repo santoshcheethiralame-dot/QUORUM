@@ -1,127 +1,27 @@
 {
  "inception": "2026-11-13",
  "capital0": 100000.0,
- "cash": 99650.4427667593,
+ "cash": 103669.57074204955,
  "units": {
   "SPY": -0.7193,
-  "EFA": -13.3077,
-  "EEM": -21.651,
-  "SMH": -1.139,
+  "EFA": -25.5723,
+  "EEM": -47.0818,
+  "SMH": -2.4903,
   "INDA": 230.7876,
-  "TLT": -8.9726,
+  "TLT": -36.3502,
   "IEF": 33.1136,
-  "GLD": -11.8316,
-  "DBC": -70.5901,
-  "VNQ": 39.4471,
-  "UUP": 282.2022,
-  "HYG": -78.2514,
+  "GLD": -25.9761,
+  "DBC": -148.7343,
+  "VNQ": 71.0118,
+  "UUP": 601.2173,
+  "HYG": -135.0213,
   "QQQ": -0.7815,
   "IWM": -7.24,
   "BTC-USD": -0.0792,
   "ETH-USD": -2.8235
  },
- "last_bar": "2026-12-24",
- "pending": [
-  {
-   "symbol": "EFA",
-   "side": "Sell",
-   "qty": 12.2646,
-   "signed_qty": -12.2646,
-   "price": 100.62,
-   "notional": 1234.06,
-   "from_w": -0.0124,
-   "to_w": -0.0238,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "EEM",
-   "side": "Sell",
-   "qty": 25.4308,
-   "signed_qty": -25.4308,
-   "price": 57.11,
-   "notional": 1452.35,
-   "from_w": -0.0114,
-   "to_w": -0.0249,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "SMH",
-   "side": "Sell",
-   "qty": 1.3513,
-   "signed_qty": -1.3513,
-   "price": 448.65,
-   "notional": 606.26,
-   "from_w": -0.0047,
-   "to_w": -0.0103,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "TLT",
-   "side": "Sell",
-   "qty": 27.3776,
-   "signed_qty": -27.3776,
-   "price": 79.67,
-   "notional": 2181.17,
-   "from_w": -0.0066,
-   "to_w": -0.0268,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "HYG",
-   "side": "Sell",
-   "qty": 56.7699,
-   "signed_qty": -56.7699,
-   "price": 76.37,
-   "notional": 4335.52,
-   "from_w": -0.0552,
-   "to_w": -0.0953,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "GLD",
-   "side": "Sell",
-   "qty": 14.1445,
-   "signed_qty": -14.1445,
-   "price": 332.44,
-   "notional": 4702.2,
-   "from_w": -0.0364,
-   "to_w": -0.0798,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "DBC",
-   "side": "Sell",
-   "qty": 78.1442,
-   "signed_qty": -78.1442,
-   "price": 28.3,
-   "notional": 2211.48,
-   "from_w": -0.0185,
-   "to_w": -0.0389,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "VNQ",
-   "side": "Buy",
-   "qty": 31.5647,
-   "signed_qty": 31.5647,
-   "price": 98.04,
-   "notional": 3094.6,
-   "from_w": 0.0358,
-   "to_w": 0.0644,
-   "decided": "2026-12-24"
-  },
-  {
-   "symbol": "UUP",
-   "side": "Buy",
-   "qty": 319.0151,
-   "signed_qty": 319.0151,
-   "price": 29.68,
-   "notional": 9468.37,
-   "from_w": 0.0774,
-   "to_w": 0.165,
-   "decided": "2026-12-24"
-  }
- ],
+ "last_bar": "2026-12-28",
+ "pending": [],
  "equity": [
   [
    "2026-11-13",
@@ -238,6 +138,10 @@
   [
    "2026-12-24",
    108171.33
+  ],
+  [
+   "2026-12-28",
+   108213.65
   ]
  ],
  "fills": [
@@ -1240,6 +1144,78 @@
    "qty": 186.1385,
    "price": 29.68,
    "notional": 5524.59
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "EFA",
+   "side": "Sell",
+   "qty": 12.2646,
+   "price": 99.62,
+   "notional": 1221.8
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "EEM",
+   "side": "Sell",
+   "qty": 25.4308,
+   "price": 56.26,
+   "notional": 1430.74
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "SMH",
+   "side": "Sell",
+   "qty": 1.3513,
+   "price": 441.98,
+   "notional": 597.25
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "TLT",
+   "side": "Sell",
+   "qty": 27.3776,
+   "price": 79.75,
+   "notional": 2183.31
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "HYG",
+   "side": "Sell",
+   "qty": 56.7699,
+   "price": 76.32,
+   "notional": 4332.4
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "GLD",
+   "side": "Sell",
+   "qty": 14.1445,
+   "price": 328.98,
+   "notional": 4653.26
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "DBC",
+   "side": "Sell",
+   "qty": 78.1442,
+   "price": 28.3,
+   "notional": 2211.48
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "VNQ",
+   "side": "Buy",
+   "qty": 31.5647,
+   "price": 97.99,
+   "notional": 3093.02
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "UUP",
+   "side": "Buy",
+   "qty": 319.0151,
+   "price": 29.79,
+   "notional": 9503.46
   }
  ]
 }
