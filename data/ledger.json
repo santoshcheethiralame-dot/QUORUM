@@ -20,8 +20,42 @@
   "BTC-USD": -0.0792,
   "ETH-USD": -2.8235
  },
- "last_bar": "2026-12-28",
- "pending": [],
+ "last_bar": "2026-12-29",
+ "pending": [
+  {
+   "symbol": "GLD",
+   "side": "Sell",
+   "qty": 3.5175,
+   "signed_qty": -3.5175,
+   "price": 324.24,
+   "notional": 1140.51,
+   "from_w": -0.0777,
+   "to_w": -0.0882,
+   "decided": "2026-12-29"
+  },
+  {
+   "symbol": "DBC",
+   "side": "Sell",
+   "qty": 55.673,
+   "signed_qty": -55.673,
+   "price": 27.8,
+   "notional": 1547.71,
+   "from_w": -0.0381,
+   "to_w": -0.0524,
+   "decided": "2026-12-29"
+  },
+  {
+   "symbol": "VNQ",
+   "side": "Buy",
+   "qty": 17.7488,
+   "signed_qty": 17.7488,
+   "price": 97.44,
+   "notional": 1729.44,
+   "from_w": 0.0638,
+   "to_w": 0.0798,
+   "decided": "2026-12-29"
+  }
+ ],
  "equity": [
   [
    "2026-11-13",
@@ -142,6 +176,10 @@
   [
    "2026-12-28",
    108213.65
+  ],
+  [
+   "2026-12-29",
+   108406.21
   ]
  ],
  "fills": [
