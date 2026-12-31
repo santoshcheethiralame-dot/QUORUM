@@ -1,7 +1,7 @@
 {
  "inception": "2026-11-13",
  "capital0": 100000.0,
- "cash": 103669.57074204955,
+ "cash": 104616.51306362501,
  "units": {
   "SPY": -0.7193,
   "EFA": -25.5723,
@@ -10,9 +10,9 @@
   "INDA": 230.7876,
   "TLT": -36.3502,
   "IEF": 33.1136,
-  "GLD": -25.9761,
-  "DBC": -148.7343,
-  "VNQ": 71.0118,
+  "GLD": -29.4936,
+  "DBC": -204.4073,
+  "VNQ": 88.7606,
   "UUP": 601.2173,
   "HYG": -135.0213,
   "QQQ": -0.7815,
@@ -20,40 +20,106 @@
   "BTC-USD": -0.0792,
   "ETH-USD": -2.8235
  },
- "last_bar": "2026-12-29",
+ "last_bar": "2026-12-30",
  "pending": [
+  {
+   "symbol": "SPY",
+   "side": "Buy",
+   "qty": 5.7735,
+   "signed_qty": 5.7735,
+   "price": 729.61,
+   "notional": 4212.4,
+   "from_w": -0.0048,
+   "to_w": 0.034,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "QQQ",
+   "side": "Buy",
+   "qty": 3.9515,
+   "signed_qty": 3.9515,
+   "price": 669.63,
+   "notional": 2646.04,
+   "from_w": -0.0048,
+   "to_w": 0.0196,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "IWM",
+   "side": "Buy",
+   "qty": 13.966,
+   "signed_qty": 13.966,
+   "price": 262.45,
+   "notional": 3665.38,
+   "from_w": -0.0175,
+   "to_w": 0.0163,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "EFA",
+   "side": "Buy",
+   "qty": 56.5602,
+   "signed_qty": 56.5602,
+   "price": 99.51,
+   "notional": 5628.31,
+   "from_w": -0.0235,
+   "to_w": 0.0284,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "EEM",
+   "side": "Buy",
+   "qty": 47.3601,
+   "signed_qty": 47.3601,
+   "price": 56.37,
+   "notional": 2669.69,
+   "from_w": -0.0245,
+   "to_w": 0.0001,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "SMH",
+   "side": "Buy",
+   "qty": 2.9599,
+   "signed_qty": 2.9599,
+   "price": 437.14,
+   "notional": 1293.89,
+   "from_w": -0.01,
+   "to_w": 0.0019,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "INDA",
+   "side": "Buy",
+   "qty": 142.5329,
+   "signed_qty": 142.5329,
+   "price": 51.13,
+   "notional": 7287.71,
+   "from_w": 0.1088,
+   "to_w": 0.176,
+   "decided": "2026-12-30"
+  },
+  {
+   "symbol": "TLT",
+   "side": "Sell",
+   "qty": 28.6432,
+   "signed_qty": -28.6432,
+   "price": 79.17,
+   "notional": 2267.68,
+   "from_w": -0.0265,
+   "to_w": -0.0474,
+   "decided": "2026-12-30"
+  },
   {
    "symbol": "GLD",
    "side": "Sell",
-   "qty": 3.5175,
-   "signed_qty": -3.5175,
-   "price": 324.24,
-   "notional": 1140.51,
-   "from_w": -0.0777,
-   "to_w": -0.0882,
-   "decided": "2026-12-29"
-  },
-  {
-   "symbol": "DBC",
-   "side": "Sell",
-   "qty": 55.673,
-   "signed_qty": -55.673,
-   "price": 27.8,
-   "notional": 1547.71,
-   "from_w": -0.0381,
-   "to_w": -0.0524,
-   "decided": "2026-12-29"
-  },
-  {
-   "symbol": "VNQ",
-   "side": "Buy",
-   "qty": 17.7488,
-   "signed_qty": 17.7488,
-   "price": 97.44,
-   "notional": 1729.44,
-   "from_w": 0.0638,
-   "to_w": 0.0798,
-   "decided": "2026-12-29"
+   "qty": 2.5772,
+   "signed_qty": -2.5772,
+   "price": 322.23,
+   "notional": 830.45,
+   "from_w": -0.0876,
+   "to_w": -0.0953,
+   "decided": "2026-12-30"
   }
  ],
  "equity": [
@@ -180,6 +246,10 @@
   [
    "2026-12-29",
    108406.21
+  ],
+  [
+   "2026-12-30",
+   108444.35
   ]
  ],
  "fills": [
@@ -1254,6 +1324,30 @@
    "qty": 319.0151,
    "price": 29.79,
    "notional": 9503.46
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "GLD",
+   "side": "Sell",
+   "qty": 3.5175,
+   "price": 324.35,
+   "notional": 1140.9
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "DBC",
+   "side": "Sell",
+   "qty": 55.673,
+   "price": 27.62,
+   "notional": 1537.69
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "VNQ",
+   "side": "Buy",
+   "qty": 17.7488,
+   "price": 97.44,
+   "notional": 1729.44
   }
  ]
 }
