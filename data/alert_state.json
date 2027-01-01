@@ -1,10 +1,10 @@
 {
  "regime": {
-  "US": "Bull run",
+  "US": "Bear market",
   "IN": "Bull run",
   "CRYPTO": "Bear market"
  },
  "buy": [],
  "sell": [],
- "tickets": "2026-12-30:9"
+ "tickets": "2026-12-31:3"
 }
